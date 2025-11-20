@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhyno EV - Home</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e8f4f8;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            padding: 20px;
+            background-color: #004d66;
+            color: #ffcc00;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .header p {
+            margin: 10px 0 0;
+            font-size: 1.2em;
+        }
+        .product-card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            margin: 20px 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .product-card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .product-card h3 {
+            margin: 10px 0;
+            color: #004d66;
+        }
+        .product-card p {
+            color: #666;
+            font-size: 1em;
+        }
+        .buy-now-button {
+            background-color: #ffcc00;
+            color: #004d66;
+            border: none;
+            padding: 15px 30px;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .buy-now-button:hover {
+            background-color: #e6b800;
+        }
+        .usp-carousel {
+            margin: 20px 0;
+            text-align: center;
+        }
+        .usp-carousel div {
+            display: none;
+            padding: 20px;
+            background-color: #004d66;
+            color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .usp-carousel div.active {
+            display: block;
+        }
+        .floating-pre-book {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #ff5733;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: background-color 0.3s;
+        }
+        .floating-pre-book:hover {
+            background-color: #e04e2a;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Rhyno EV</h1>
+        <p>Engineering solutions that solve problems</p>
+    </div>
+    <div class="container">
+        <div class="product-card">
+            <img src="bike.png" alt="Rhyno SE03 Lite" width="300" height="200">
+            <h3>Rhyno SE03 Lite</h3>
+            <p>Experience elegance, comfort, and style with the Rhyno SE03 Lite. Perfect for fleet operators and tourists.</p>
+            <button class="buy-now-button">Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="black.png" alt="Rhyno SE03" width="300" height="200">
+            <h3>Rhyno SE03</h3>
+            <p>Enhanced performance and reliability, the Rhyno SE03 is designed for those who seek the best in electric mobility.</p>
+            <button class="buy-now-button">Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="red.png" alt="Rhyno SE03 Max" width="300" height="200">
+            <h3>Rhyno SE03 Max</h3>
+            <p>The ultimate in electric scooters, the Rhyno SE03 Max offers unmatched performance and luxury.</p>
+            <button class="buy-now-button">Buy Now</button>
+        </div>
+
+        <div class="usp-carousel">
+            <div class="usp active">Our USP 1: Best in class battery life</div>
+            <div class="usp">Our USP 2: Cutting-edge design</div>
+            <div class="usp">Our USP 3: Environmentally friendly</div>
+        </div>
+    </div>
+    <button class="floating-pre-book">Pre-book Now</button>
+
+    <script>
+      
+        let currentIndex = 0;
+        const usps = document.querySelectorAll('.usp-carousel .usp');
+        setInterval(() => {
+            usps[currentIndex].classList.remove('active');
+            currentIndex = (currentIndex + 1) % usps.length;
+            usps[currentIndex].classList.add('active');
+        }, 3000); 
+    </script>
+</body>
+</html>

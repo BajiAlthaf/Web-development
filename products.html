@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhyno Products</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            height: 100vh;
+        }
+        .menu {
+            width: 80%;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            margin: 20px 0;
+        }
+        .menu-item {
+            border-bottom: 1px solid #ddd;
+        }
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+        .menu-item h3 {
+            margin: 0;
+            padding: 15px;
+            background: #007bff;
+            color: white;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .menu-item h3:hover {
+            background: #0056b3;
+        }
+        .menu-item .description {
+            display: none;
+            padding: 15px;
+            background: #f9f9f9;
+            color: #333;
+        }
+        .menu-item.active .description {
+            display: block;
+        }
+        .menu-item h3 .arrow {
+            transition: transform 0.3s;
+        }
+        .menu-item.active h3 .arrow {
+            transform: rotate(180deg);
+        }
+        .description img {
+            width: 100%;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        .specs {
+            font-size: 0.9em;
+        }
+        .buy-button {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 20px;
+            background: #28a745;
+            color: white;
+            text-align: center;
+            border-radius: 5px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        .buy-button:hover {
+            background: #218838;
+        }
+    </style>
+</head>
+<body>
+
+<div class="menu">
+    <div class="menu-item" onclick="toggleDescription(this)">
+        <h3>SE03 Lite <span class="arrow">&#9662;</span></h3>
+        <div class="description">
+            <img src="bike.png" alt="SE03 Lite">
+            <div class="specs">
+                <p><strong>Battery:</strong> 1.8Kwh</p>
+                <p><strong>Battery Features:</strong> LFP with 1500 cycles, Active Balancing, Waterproof (IP67)</p>
+                <p><strong>Battery Warranty:</strong> 3 years</p>
+                <p><strong>Charging Time:</strong> 3 hours (12A)</p>
+                <p><strong>Motor:</strong> 1500W</p>
+                <p><strong>Max Speed:</strong> 55 km/h</p>
+                <p><strong>Warranty on Electronics:</strong> 1 year</p>
+                <p><strong>Max Range:</strong> 100 km</p>
+                <a href="#" class="buy-button">Buy Now</a>
+            </div>
+        </div>
+    </div>
+    <div class="menu-item" onclick="toggleDescription(this)">
+        <h3>SE03 <span class="arrow">&#9662;</span></h3>
+        <div class="description">
+            <img src="black.png" alt="SE03">
+            <div class="specs">
+                <p><strong>Battery:</strong> 2.7Kwh</p>
+                <p><strong>Battery Features:</strong> LFP with 1500 cycles, Active Balancing, Waterproof (IP67)</p>
+                <p><strong>Battery Warranty:</strong> 3 years</p>
+                <p><strong>Charging Time:</strong> 4 hours (12A)</p>
+                <p><strong>Motor:</strong> 1500W</p>
+                <p><strong>Max Speed:</strong> 55 km/h</p>
+                <p><strong>Warranty on Electronics:</strong> 1 year</p>
+                <p><strong>Max Range:</strong> 150 km</p>
+                <a href="#" class="buy-button">Buy Now</a>
+            </div>
+        </div>
+    </div>
+    <div class="menu-item" onclick="toggleDescription(this)">
+        <h3>SE03 Max <span class="arrow">&#9662;</span></h3>
+        <div class="description">
+            <img src="red.png" alt="SE03 Max">
+            <div class="specs">
+                <p><strong>Battery:</strong> 2.7Kwh</p>
+                <p><strong>Battery Features:</strong> LFP with 1500 cycles, Active Balancing, Waterproof (IP67)</p>
+                <p><strong>Battery Warranty:</strong> 3 years</p>
+                <p><strong>Charging Time:</strong> 4 hours (12A)</p>
+                <p><strong>Motor:</strong> 2000W</p>
+                <p><strong>Max Speed:</strong> 65 km/h</p>
+                <p><strong>Warranty on Electronics:</strong> 1 year</p>
+                <p><strong>Max Range:</strong> 120 km</p>
+                <a href="#" class="buy-button">Buy Now</a>
+            </div>
+        </div>
+    </div>
+    <div class="menu-item" onclick="toggleDescription(this)">
+        <h3>Compare all <span class="arrow">&#9662;</span></h3>
+        <div class="description">
+            <img src="grp.png" alt="Compare all">
+            <div class="specs">
+                <p><strong>SE03 Lite:</strong></p>
+                <ul>
+                    <li>Battery: 1.8Kwh</li>
+                    <li>Battery Features: LFP with 1500 cycles, Active Balancing, Waterproof (IP67)</li>
+                    <li>Battery Warranty: 3 years</li>
+                    <li>Charging Time: 3 hours (12A)</li>
+                    <li>Motor: 1500W</li>
+                    <li>Max Speed: 55 km/h</li>
+                    <li>Warranty on Electronics: 1 year</li>
+                    <li>Max Range: 100 km</li>
+                </ul>
+                <p><strong>SE03:</strong></p>
+                <ul>
+                    <li>Battery: 2.7Kwh</li>
+                    <li>Battery Features: LFP with 1500 cycles, Active Balancing, Waterproof (IP67)</li>
+                    <li>Battery Warranty: 3 years</li>
+                    <li>Charging Time: 4 hours (12A)</li>
+                    <li>Motor: 1500W</li>
+                    <li>Max Speed: 55 km/h</li>
+                    <li>Warranty on Electronics: 1 year</li>
+                    <li>Max Range: 150 km</li>
+                </ul>
+                <p><strong>SE03 Max:</strong></p>
+                <ul>
+                    <li>Battery: 2.7Kwh</li>
+                    <li>Battery Features: LFP with 1500 cycles, Active Balancing, Waterproof (IP67)</li>
+                    <li>Battery Warranty: 3 years</li>
+                    <li>Charging Time: 4 hours (12A)</li>
+                    <li>Motor: 2000W</li>
+                    <li>Max Speed: 65 km/h</li>
+                    <li>Warranty on Electronics: 1 year</li>
+                    <li>Max Range: 120 km</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function toggleDescription(element) {
+        element.classList.toggle('active');
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhyno EV</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> 
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;700&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: 'Lato', 'Poppins', sans-serif;
+            color: #FFFFFF;
+            background-color: #252525;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            background-color: #202020;
+        }
+        .logo img {
+            height: 200px;
+            width: 200px;
+        }
+        .menu {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .menu a {
+            color: #FFFFFF;
+            text-decoration: none;
+        }
+        .menu a:hover {
+            color: #FFD700; 
+        }
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: url('path_to_hero_image.jpg') no-repeat center center/cover;
+        }
+        .hero h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .content {
+            padding: 40px 20px;
+            background-color: #131313;
+        }
+        .content h2, .content p {
+            margin: 20px 0;
+        }
+        .footer {
+            padding: 20px;
+            text-align: center;
+            background-color: #202020;
+        }
+        .footer a {
+            color: #FFFFFF;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .footer a:hover {
+            color: #FFD700; 
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="Logo without tagline.jpg.png" alt="Rhyno EV">
+        </div>
+        <nav class="menu">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="contentus.html">Contact Us</a>
+            <a href="pre-book.html">Pre-book Now</a>
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+            <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Let's Elevate Your Ride Experience With Rhyno – Where Superiority Meets <span id="changing-word">Style</span>.</h1>
+    </section>
+
+    <section class="content">
+        <h2>About Us</h2>
+        <p>Established in 2019 by an automotive engineer with a vision for sustainable and robust mobility solutions...</p>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 Rhyno Wheels Private Limited</p>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="refund-policy.html">Refund Policy</a>
+        <a href="website-Policy.html">Website Policy</a>
+        <a href="contentus.html">Contact Us</a>
+        <a href="products.html">Products</a>
+        <a href="https://www.linkedin.com" target="_blank">Career</a>
+        <a href="rentals.html">Rentals</a>
+        <a href="https://www.instagram.com" target="_blank"><i class="fa-brands fa-instagram" alt="Instagram"></i></a>
+        <a href="https://www.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin" alt="LinkedIn"></i></a>
+    </footer>
+
+    <script>
+        const words = ["Style", "Elegance", "Minimalism", "Comfort"];
+        let index = 0;
+        const changingWordElement = document.getElementById("changing-word");
+
+        setInterval(() => {
+            index = (index + 1) % words.length;
+            changingWordElement.textContent = words[index];
+        }, 2000);
+    </script>
+</body>
+</html>
